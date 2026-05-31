@@ -1,0 +1,6 @@
+{
+  "name": "MediExplain AI",
+  "description": "An AI-powered medicine explainer that translates complex pharmaceutical jargon into simple, patient-friendly guidance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
